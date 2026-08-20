@@ -1,0 +1,419 @@
+/* ===============================
+   GLOBAL
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f3f6;
+    color: #212121;
+}
+
+
+/* ===============================
+   NAVBAR
+================================ */
+
+.flipkart-navbar {
+    background: #2874f0;
+    padding: 10px 0;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 20px;
+}
+
+.logo span {
+    display: block;
+    font-size: 11px;
+    color: #ffe500;
+    font-weight: 500;
+    margin-left: 8px;
+}
+
+.search-box {
+    background: white;
+    height: 40px;
+    max-width: 550px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.search-box i {
+    color: #2874f0;
+    font-size: 18px;
+    margin-left: 15px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 0 15px;
+    font-size: 14px;
+}
+
+.nav-link {
+    color: white !important;
+    font-size: 14px;
+    margin: 0 8px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffe500 !important;
+}
+
+.nav-link i {
+    margin-right: 5px;
+}
+
+.login-btn {
+    background: white;
+    color: #2874f0 !important;
+    padding: 8px 30px !important;
+    border-radius: 2px;
+    font-weight: 600;
+}
+
+
+/* ===============================
+   CATEGORY
+================================ */
+
+.category-section {
+    background: white;
+    padding: 15px 0;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+
+.category {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category:hover {
+    transform: translateY(-5px);
+}
+
+.category img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.category p {
+    margin-top: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* ===============================
+   HERO
+================================ */
+
+.hero-section {
+    margin-top: 10px;
+}
+
+.carousel-item {
+    height: 400px;
+}
+
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+    filter: brightness(65%);
+}
+
+.carousel-caption {
+    bottom: 25%;
+}
+
+.carousel-caption h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.carousel-caption p {
+    font-size: 20px;
+}
+
+.shop-btn {
+    background: #ff9f00;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-weight: 600;
+}
+
+.shop-btn:hover {
+    background: #fb641b;
+    color: white;
+}
+
+
+/* ===============================
+   PRODUCTS
+================================ */
+
+.products-section {
+    padding: 35px 0;
+}
+
+.section-heading {
+    background: white;
+    padding: 18px 25px;
+    margin-bottom: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-heading h2 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.view-btn {
+    background: #2874f0;
+    color: white;
+    border-radius: 2px;
+    padding: 8px 20px;
+}
+
+.view-btn:hover {
+    background: #1259c7;
+    color: white;
+}
+
+
+/* ===============================
+   PRODUCT CARD
+================================ */
+
+.product-card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    height: 100%;
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.product-img {
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-img img {
+    max-width: 100%;
+    max-height: 180px;
+    object-fit: contain;
+}
+
+.product-card h5 {
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+.product-card h6 {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.product-card .offer {
+    color: #388e3c;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.product-card span {
+    color: #878787;
+    font-size: 13px;
+}
+
+
+/* ===============================
+   OFFER BANNER
+================================ */
+
+.offer-section {
+    padding-bottom: 40px;
+}
+
+.offer-banner {
+    background: linear-gradient(
+        135deg,
+        #2874f0,
+        #1259c7
+    );
+
+    color: white;
+
+    padding: 35px 45px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-radius: 5px;
+}
+
+.offer-banner p {
+    margin: 0;
+    color: #ffe500;
+    font-weight: 600;
+}
+
+.offer-banner h2 {
+    font-size: 32px;
+    margin: 5px 0;
+}
+
+.offer-btn {
+    background: #ff9f00;
+    color: white;
+    padding: 12px 30px;
+    font-weight: 600;
+}
+
+.offer-btn:hover {
+    background: #fb641b;
+    color: white;
+}
+
+
+/* ===============================
+   FOOTER
+================================ */
+
+footer {
+    background: #172337;
+    color: white;
+    padding: 45px 0 20px;
+}
+
+footer h5 {
+    color: #878787;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+footer a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+footer a:hover {
+    color: #2874f0;
+}
+
+.social-icons {
+    display: flex;
+    gap: 18px;
+}
+
+.social-icons a {
+    font-size: 20px;
+}
+
+footer hr {
+    border-color: #454d5e;
+    margin-top: 35px;
+}
+
+.copyright {
+    text-align: center;
+    color: #878787;
+    font-size: 13px;
+}
+
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .search-box {
+        max-width: 100%;
+    }
+
+    .carousel-item {
+        height: 280px;
+    }
+
+    .carousel-item img {
+        height: 280px;
+    }
+
+    .carousel-caption {
+        bottom: 15%;
+    }
+
+    .carousel-caption h1 {
+        font-size: 28px;
+    }
+
+    .carousel-caption p {
+        font-size: 14px;
+    }
+
+    .category img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .category p {
+        font-size: 12px;
+    }
+
+    .offer-banner {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .offer-banner h2 {
+        font-size: 25px;
+    }
+
+    footer {
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}

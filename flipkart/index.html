@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flipkart - Online Shopping</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark flipkart-navbar sticky-top">
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand logo" href="#">
+            Flipkart
+            <span>Explore Plus ✨</span>
+        </a>
+
+        <!-- Mobile button -->
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+
+            <!-- Search -->
+            <form class="search-box mx-lg-4 my-3 my-lg-0">
+                <i class="bi bi-search"></i>
+                <input
+                    type="search"
+                    placeholder="Search for Products, Brands and More">
+            </form>
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link login-btn" href="#">
+                        <i class="bi bi-person"></i>
+                        Login
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        <i class="bi bi-cart3"></i>
+                        Cart
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        <i class="bi bi-shop"></i>
+                        Become a Seller
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- ================= CATEGORY SECTION ================= -->
+
+<section class="category-section">
+    <div class="container">
+
+        <div class="row text-center">
+
+            <div class="col-4 col-md-2 category">
+                <img src="https://rukminim2.flixcart.com/image/128/128/xif0q/mobile/i/8/2/-original-imah4q5g7zqfgyxg.jpeg"
+                     alt="Mobiles">
+                <p>Mobiles</p>
+            </div>
+
+            <div class="col-4 col-md-2 category">
+                <img src="https://rukminim2.flixcart.com/image/128/128/xif0q/laptop/5/k/m/-original-imahf4j6kqjz8z9f.jpeg"
+                     alt="Laptops">
+                <p>Laptops</p>
+            </div>
+
+            <div class="col-4 col-md-2 category">
+                <img src="https://rukminim2.flixcart.com/image/128/128/xif0q/t-shirt/v/e/8/m-tsrt-catalog-original-imagwz8z3q9zjz5y.jpeg"
+                     alt="Fashion">
+                <p>Fashion</p>
+            </div>
+
+            <div class="col-4 col-md-2 category">
+                <img src="https://rukminim2.flixcart.com/image/128/128/xif0q/refrigerator-new/0/f/c/-original-imagw8z7h2zj4z9z.jpeg"
+                     alt="Appliances">
+                <p>Appliances</p>
+            </div>
+
+            <div class="col-4 col-md-2 category">
+                <img src="https://rukminim2.flixcart.com/image/128/128/xif0q/headphone/r/y/j/-original-imah2z4z9y8z8z8z.jpeg"
+                     alt="Electronics">
+                <p>Electronics</p>
+            </div>
+
+            <div class="col-4 col-md-2 category">
+                <img src="https://rukminim2.flixcart.com/image/128/128/xif0q/grocery/0/z/5/-original-imagw8z7h2zj4z9z.jpeg"
+                     alt="Grocery">
+                <p>Grocery</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= HERO SLIDER ================= -->
+
+<section class="hero-section">
+
+    <div class="container-fluid px-0">
+
+        <div id="heroCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel">
+
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+                <button data-bs-target="#heroCarousel"
+                        data-bs-slide-to="0"
+                        class="active"></button>
+
+                <button data-bs-target="#heroCarousel"
+                        data-bs-slide-to="1"></button>
+
+                <button data-bs-target="#heroCarousel"
+                        data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1600&q=80"
+                        class="d-block w-100"
+                        alt="Shopping">
+
+                    <div class="carousel-caption">
+                        <h1>Big Shopping Days</h1>
+                        <p>Great deals are waiting for you</p>
+                        <button class="btn shop-btn">
+                            Shop Now
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1600&q=80"
+                        class="d-block w-100"
+                        alt="Offers">
+
+                    <div class="carousel-caption">
+                        <h1>Exclusive Offers</h1>
+                        <p>Save more on your favorite products</p>
+                        <button class="btn shop-btn">
+                            Explore Deals
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=1600&q=80"
+                        class="d-block w-100"
+                        alt="Electronics">
+
+                    <div class="carousel-caption">
+                        <h1>Latest Electronics</h1>
+                        <p>Upgrade your lifestyle today</p>
+                        <button class="btn shop-btn">
+                            Buy Now
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#heroCarousel"
+                    data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"></span>
+
+            </button>
+
+            <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#heroCarousel"
+                    data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"></span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DEALS SECTION ================= -->
+
+<section class="products-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Deals of the Day</h2>
+
+            <button class="btn view-btn">
+                View All
+            </button>
+        </div>
+
+
+        <div class="row g-4">
+
+            <!-- Product 1 -->
+            <div class="col-6 col-md-4 col-lg-3">
+
+                <div class="product-card">
+
+                    <div class="product-img">
+                        <img
+                            src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=500&q=80"
+                            alt="Smartphone">
+                    </div>
+
+                    <h5>Premium Smartphone</h5>
+
+                    <p class="offer">Special Price</p>
+
+                    <h6>From ₹14,999</h6>
+
+                    <span>Up to 30% Off</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="col-6 col-md-4 col-lg-3">
+
+                <div class="product-card">
+
+                    <div class="product-img">
+                        <img
+                            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=80"
+                            alt="Shoes">
+                    </div>
+
+                    <h5>Running Shoes</h5>
+
+                    <p class="offer">Min. 50% Off</p>
+
+                    <h6>From ₹799</h6>
+
+                    <span>Top Brands</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="col-6 col-md-4 col-lg-3">
+
+                <div class="product-card">
+
+                    <div class="product-img">
+                        <img
+                            src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=80"
+                            alt="Watch">
+                    </div>
+
+                    <h5>Smart Watches</h5>
+
+                    <p class="offer">Best Sellers</p>
+
+                    <h6>From ₹1,499</h6>
+
+                    <span>Up to 60% Off</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="col-6 col-md-4 col-lg-3">
+
+                <div class="product-card">
+
+                    <div class="product-img">
+                        <img
+                            src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=500&q=80"
+                            alt="Headphones">
+                    </div>
+
+                    <h5>Wireless Headphones</h5>
+
+                    <p class="offer">Hot Deal</p>
+
+                    <h6>From ₹999</h6>
+
+                    <span>Up to 45% Off</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= OFFER BANNER ================= -->
+
+<section class="offer-section">
+
+    <div class="container">
+
+        <div class="offer-banner">
+
+            <div>
+                <p>LIMITED TIME OFFER</p>
+                <h2>Get Extra ₹500 Off</h2>
+                <span>On selected products</span>
+            </div>
+
+            <button class="btn offer-btn">
+                Shop Now
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-md-3">
+
+                <h5>ABOUT</h5>
+
+                <a href="#">Contact Us</a>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Flipkart Stories</a>
+
+            </div>
+
+
+            <div class="col-md-3">
+
+                <h5>HELP</h5>
+
+                <a href="#">Payments</a>
+                <a href="#">Shipping</a>
+                <a href="#">Cancellation & Returns</a>
+                <a href="#">FAQ</a>
+
+            </div>
+
+
+            <div class="col-md-3">
+
+                <h5>CONSUMER POLICY</h5>
+
+                <a href="#">Cancellation & Returns</a>
+                <a href="#">Terms Of Use</a>
+                <a href="#">Security</a>
+                <a href="#">Privacy</a>
+
+            </div>
+
+
+            <div class="col-md-3">
+
+                <h5>FOLLOW US</h5>
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <hr>
+
+        <div class="copyright">
+
+            © 2026 Flipkart-style Landing Page | Made with HTML, CSS & Bootstrap
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+</script>
+
+</body>
+</html>
